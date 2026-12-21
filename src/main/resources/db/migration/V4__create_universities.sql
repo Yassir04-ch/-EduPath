@@ -1,0 +1,8 @@
+CREATE TABLE universities (
+    id BIGSERIAL PRIMARY KEY,
+    user_id UUID NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+    name VARCHAR(255) NOT NULL,
+    type VARCHAR(30),
+    city VARCHAR(100),
+    status VARCHAR(30) NOT NULL
+);

@@ -1,0 +1,5 @@
+CREATE TABLE academic_years (
+    id BIGSERIAL PRIMARY KEY,
+    label VARCHAR(50) NOT NULL,
+    is_current BOOLEAN NOT NULL DEFAULT FALSE
+);
