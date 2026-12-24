@@ -1,0 +1,1 @@
+ALTER TABLE academic_records ADD COLUMN domain VARCHAR(50) NOT NULL;

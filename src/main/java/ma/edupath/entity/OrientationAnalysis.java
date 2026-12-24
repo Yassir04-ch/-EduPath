@@ -5,6 +5,7 @@ import lombok.AllArgsConstructor;
 import lombok.Getter;
 import lombok.NoArgsConstructor;
 import lombok.Setter;
+import ma.edupath.entity.enums.OrientationStatus;
 import org.hibernate.annotations.CreationTimestamp;
 
 import java.time.LocalDateTime;
@@ -30,7 +31,9 @@ public class OrientationAnalysis {
     @Column(name = "engine_version")
     private String engineVersion;
 
-    // Composition : les recommandations meurent avec l'analyse
+    @Enumerated(EnumType.STRING)
+    private OrientationStatus status;
+
     @OneToMany(mappedBy = "analysis", cascade = CascadeType.ALL, orphanRemoval = true)
     private List<Recommendation> recommendations = new ArrayList<>();
 }

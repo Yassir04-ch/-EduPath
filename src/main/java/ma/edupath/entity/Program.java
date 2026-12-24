@@ -6,6 +6,7 @@ import lombok.Getter;
 import lombok.NoArgsConstructor;
 import lombok.Setter;
 import ma.edupath.entity.Establishment;
+import ma.edupath.entity.enums.Domain;
 
 @Entity
 @Table(name = "programs")
@@ -26,6 +27,10 @@ public class Program {
     private Integer durationYears;
 
     private String language;
+
+    @Enumerated(EnumType.STRING)
+    @Column(name = "domain" ,nullable = false)
+    private Domain domain;
 
     @Column(nullable = false)
     private boolean active = true;

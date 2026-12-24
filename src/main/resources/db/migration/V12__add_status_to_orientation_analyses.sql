@@ -1,0 +1,1 @@
+ALTER TABLE orientation_analyses ADD COLUMN status VARCHAR(30);

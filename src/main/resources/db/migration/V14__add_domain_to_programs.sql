@@ -1,0 +1,1 @@
+ALTER TABLE programs ADD COLUMN domain VARCHAR(50) NOT NULL;

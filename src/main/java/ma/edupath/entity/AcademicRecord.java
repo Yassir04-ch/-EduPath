@@ -5,6 +5,7 @@ import lombok.AllArgsConstructor;
 import lombok.Getter;
 import lombok.NoArgsConstructor;
 import lombok.Setter;
+import ma.edupath.entity.enums.Domain;
 
 import java.math.BigDecimal;
 
@@ -25,6 +26,10 @@ public class AcademicRecord {
 
     @Column(name = "general_average", precision = 4, scale = 2)
     private BigDecimal generalAverage;
+
+    @Enumerated(EnumType.STRING)
+    @Column(name = "domain" ,nullable = false)
+    private Domain domain;
 
     private String mention;
 }
